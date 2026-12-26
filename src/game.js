@@ -343,13 +343,24 @@
       ctx.fillStyle = 'rgba(0,0,0,0.6)';
       ctx.fillRect(0, 0, W, H);
       ctx.fillStyle = '#fff';
+      // Evergreen identity first (tester red flag: trend-dependence).
+      // The mechanic — not the meme word — is the headline, so the game
+      // stays findable and understandable if 'brainrot' search decays.
+      // 'Brainrot' is kept only as a secondary subtitle; internal ids,
+      // save keys and boss/zone names are unchanged, so dropping the
+      // subtitle later needs no save migration. See docs/DISCOVERABILITY.md.
       ctx.font = 'bold 26px sans-serif';
-      ctx.fillText('Brainrot:', 20, 240);
-      ctx.fillText('Tactical Aura Rush', 20, 272);
+      ctx.fillText('Tactical Aura Rush', 20, 240);
       ctx.font = '15px sans-serif';
-      ctx.fillText('Drag to steer. Pass gates, earn aura,', 20, 310);
-      ctx.fillText('spend it on one squad choice per gate.', 20, 332);
-      ctx.fillText('Tap Start Run to play.', 20, 354);
+      ctx.fillText('Squad gate runner & boss rush', 20, 264);
+      ctx.fillText('7 zones, 7 gate rules, 7 bosses —', 20, 292);
+      ctx.fillText('every aura choice builds your squad.', 20, 314);
+      ctx.fillText('Drag to steer. Pass gates, earn aura,', 20, 342);
+      ctx.fillText('spend it on one squad choice per gate.', 20, 364);
+      ctx.fillStyle = '#9ccc65';
+      ctx.fillText('a brainrot boss-rush', 20, 392);
+      ctx.fillStyle = '#fff';
+      ctx.fillText('Tap Start Run to play.', 20, 420);
     }
   };
 
